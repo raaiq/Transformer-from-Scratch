@@ -1,0 +1,4 @@
+.vscode/
+saved_dataset/
+tokenizer_*.json
+__pycache__/
